@@ -1,0 +1,45 @@
+# Cycle Configuration
+# The twin reads this every morning to know what to focus on.
+# Change it whenever your situation changes.
+
+# Mode options:
+#   multi-company    — different company each day
+#   multi-project    — different project each day (within one company or across)
+#   single-focus     — all-in on one thing
+mode: multi-company
+
+# How long before reviewing and potentially changing the cycle
+duration: 2-weeks
+
+# Daily focus assignments
+# Use your company/project names. DELETE day is sacred — that's when you prune.
+focus:
+  monday: "Company A"
+  tuesday: "Company B"
+  wednesday: "Company C"
+  thursday: "Company D"
+  friday: DELETE        # simplify, kill, automate, cross-project review
+  saturday: "Personal"  # optional — personal project, side thing
+  sunday: Rest          # no work, no screens
+
+# Stage-filtered questions (the twin uses these to set daily priorities)
+# Update the stage as your companies evolve
+stages:
+  "Company A":
+    stage: pre-revenue          # pre-revenue | pmf-hunt | scaling
+    question: "What are we learning?"
+  "Company B":
+    stage: pmf-hunt
+    question: "What are we closing?"
+  "Company C":
+    stage: scaling
+    question: "What's the bottleneck?"
+  "Company D":
+    stage: pre-revenue
+    question: "What are we learning?"
+
+# Fundraise check (optional — the twin checks this on Friday)
+# fundraise:
+#   status: paused
+#   trigger: "50% MoM growth for 3 consecutive months"
+#   fastest_path: "Company B"
